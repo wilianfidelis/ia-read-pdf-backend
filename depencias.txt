@@ -1,0 +1,16 @@
+sudo apt-get install tesseract-ocr
+sudo apt-get install pdf2image
+sudo apt-get install pandas
+pip install pandas
+pip install openpyxl
+pip install mysql-connector-python
+pip install flask-sqlalchemy mysql-connector-python
+
+tesseract
+https://github.com/UB-Mannheim/tesseract/wiki
+Linguagem
+https://github.com/Tesseract-OCR/tessdata
+
+linux
+sudo apt install tesseract-ocr
+sudo apt install libtesseract-dev
